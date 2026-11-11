@@ -1,0 +1,30 @@
+{
+	"Name": "Tapo Toggler",
+	"Version": "0.1.0.0",
+	"Author": "fishbowler",
+	"Actions": [
+		{
+			"Name": "Tapo Toggle",
+			"UUID": "net.fishbowler.tapo-toggler.toggle",
+			"Icon": "imgs/actions/toggle/icon",
+			"Tooltip": "Shows whether the Tapo plug is on, and toggles it when pressed.",
+			"Controllers": ["Keypad"],
+			"DisableAutomaticStates": true,
+			"SupportedInMultiActions": false,
+			"States": [
+				{ "Image": "imgs/actions/toggle/off", "TitleAlignment": "bottom" },
+				{ "Image": "imgs/actions/toggle/on", "TitleAlignment": "bottom" }
+			]
+		}
+	],
+	"Category": "Tapo Toggler",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Two-state key that shows and toggles a TP-Link Tapo plug on the local network.",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Software": { "MinimumVersion": "7.1" },
+	"OS": [{ "Platform": "mac", "MinimumVersion": "12" }],
+	"Nodejs": { "Version": "24", "Debug": "enabled" },
+	"UUID": "net.fishbowler.tapo-toggler"
+}

@@ -1,0 +1,16 @@
+# Settings for plug.sh. Copy to plug.conf (git-ignored) and edit:
+#   cp plug.conf.example plug.conf
+# One KEY=value per line. Environment variables of the same name override.
+
+# Required: the plug's IP address (give it a DHCP reservation).
+PLUG_HOST=192.168.1.50
+
+# Optional: pin the connection settings so kasa skips discovery on each call.
+# Get the values for your plug with:
+#   KASA_USERNAME=you@example.com KASA_PASSWORD=... \
+#     .venv/bin/kasa --host <PLUG_HOST> discover config
+# Example for a P110 on firmware 1.4.x:
+#KASA_TYPE=smart
+#KASA_ENCRYPT_TYPE=klap
+#KASA_LOGIN_VERSION=2
+#KASA_HTTPS=false

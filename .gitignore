@@ -1,0 +1,9 @@
+# Python venv (rebuild per README)
+.venv/
+__pycache__/
+
+# macOS
+.DS_Store
+
+# Local plug settings (see README)
+plug.conf
